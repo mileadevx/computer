@@ -122,7 +122,7 @@
   "dependencies": {
     "acorn": "^8.17.0",
     "capnweb": "^0.10.0",
-    "just-bash": "^3.0.1"
+    "just-bash": "^3.6.2"
   },
   "peerDependencies": {
     "@cloudflare/workers-types": "^4.20260616.1 || ^5.20260921.1",
