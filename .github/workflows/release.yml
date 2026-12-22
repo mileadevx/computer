@@ -34,7 +34,7 @@ concurrency:
 jobs:
   release:
     if: ${{ (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success') && github.repository_owner == 'cloudflare' }}
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 30
     permissions:
       # The version path dispatches CI for the release branch.
